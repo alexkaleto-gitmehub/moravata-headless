@@ -1,0 +1,13 @@
+# WordPress системни файлове (следим само нашия custom плъгин)
+WordPress/*
+!WordPress/wp-content/
+WordPress/wp-content/*
+!WordPress/wp-content/plugins/
+WordPress/wp-content/plugins/*
+!WordPress/wp-content/plugins/moravata-headless-core/
+
+# React / Node
+React/node_modules/
+React/dist/
+.env
+.DS_Store
